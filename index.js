@@ -18,7 +18,7 @@ const TOKENS = [
   process.env.DISCORD_TOKEN_7  // ৭ম আইডির টোকেন
 ].filter(Boolean);
 
-const VC_ID = process.env.VC_ID || '1126797582715326524'; // আপনার ভয়েস চ্যানেলের আইডি
+const VC_ID = process.env.VC_ID || process.env.CHANNEL_ID;
 
 // স্ট্যাটাস ট্র্যাকিং (ড্যাশবোর্ডের জন্য)
 const states = TOKENS.map((_, i) => ({
